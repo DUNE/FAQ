@@ -86,6 +86,8 @@ Note: physics group storage scopes require that files have valid metadata (unlik
 
 Last month, [four dozen next generation particle physicists](https://www.instagram.com/p/DYYmuLYFImC/) participated in an immersive [data analysis school](https://npc.fnal.gov/npc-data-analysis-school/) focused specifically on DUNE software, computing, and analysis tools. This inaugural week of learning included physics lectures and hands-on exercises on topics that included TPC and light simulations, reconstruction using Pandora, SPINE, CAF selections, and MaCh3. Prior to the event, the training group offered [Computing Basics](https://dune.github.io/computing-basics/) support. Kudos to the organizing and program committees for their work to make this event a success, and to Vishvas Pandey and Mike Kirby for their pedagogical leadership and perennial vision for DUNE DAS.
 
+FermiNews has an [article](https://news.fnal.gov/2026/06/fermilabs-neutrino-physics-center-hosts-inaugural-dune-data-analysis-school/)
+
 
 ## Updates and reminders from previous months
 
