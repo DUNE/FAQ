@@ -4,8 +4,9 @@
 # this is for spack v1.1
 echo "setup-prototype.sh"
 . /cvmfs/dune.opensciencegrid.org/spack/setup-env.sh
-spack env activate dunesw-10_32_00d00-justin-01_06_05-prototype
-echo "Activated dunesw-10_32_00d00-justin-01_06_05-prototype"
+# go back to rucio v38
+spack env activate dunesw-10_31_00d00-justin-01_06_05-prototype
+echo "Activated dunesw-10_31_00d00-justin-01_06_05-prototype to get rucio v38"
 
 echo "load GCC so don't use system"
 echo "GCC"
