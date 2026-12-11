@@ -1,2 +1,2 @@
-lar -c webevdjob fd1z2x6.fcl $1
+lar -c webevdjob_fd1x2x6.fcl $1
 

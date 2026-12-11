@@ -2,7 +2,7 @@ export RUCIO_ACCOUNT=justinreadonly
 export METACAT_AUTH_SERVER_URL=https://metacat.fnal.gov:8143/auth/dune
 export METACAT_SERVER_URL=https://metacat.fnal.gov:9443/dune_meta_prod/app
 
-export DUNESW_VERSION=v10_32_00d01
+export DUNESW_VERSION=v10_31_00d00
 export DUNESW_QUALIFIER=e26:prof
 source /cvmfs/dune.opensciencegrid.org/products/dune/setup_dune.sh
 
