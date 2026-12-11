@@ -19,7 +19,7 @@ physics: {
       generator: {
          AngleDist: 0
          P0: [
-            1.05
+            5.00
          ]
          PDG: [
             22, 11, 13, 2212, 2112, 211, 111
@@ -41,13 +41,13 @@ physics: {
             90
          ]
          SigmaX: [
-            360
+            0
          ]
          SigmaY: [
-            600
+            0
          ]
          SigmaZ: [
-            695
+            0
          ]
          T0: [
             500
@@ -60,13 +60,13 @@ physics: {
             0
          ]
          X0: [
-            100
+            300
          ]
          Y0: [
-            100
+            300
          ]
          Z0: [
-            695
+            300
          ]
          module_type: "SingleGen"
       }
