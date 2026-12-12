@@ -14,7 +14,7 @@ export DUNEAPP=/exp/dune/app/users/$USER
 setup -B dunesw ${DUNESW_VERSION} -q ${DUNESW_QUALIFIER}
 setup -B dunereco ${DUNESW_VERSION} -q ${DUNESW_QUALIFIER}
 
-setup webevd v10_21_00 -q ${DUNESW_QUALIFIER}
+#setup webevd v10_21_00 -q ${DUNESW_QUALIFIER}
 setup metacat
 setup rucio
 setup justin
