@@ -35,10 +35,10 @@ physics: {
             500
          ]
          SigmaThetaXZ: [
-            180
+            0
          ]
          SigmaThetaYZ: [
-            90
+            0
          ]
          SigmaX: [
             0
@@ -60,10 +60,10 @@ physics: {
             0
          ]
          X0: [
-            300
+            200
          ]
          Y0: [
-            300
+            200
          ]
          Z0: [
             300
