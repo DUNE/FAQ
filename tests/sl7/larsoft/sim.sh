@@ -1,4 +1,4 @@
-EVENTS=2
+EVENTS=21
 
 lar -n $EVENTS -c particles.fcl  -o gen_particles_$EVENTS.root >& gen_particles_$EVENTS.log
 if [ $? -ne 0 ]; then
