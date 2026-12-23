@@ -19,14 +19,14 @@ physics: {
       generator: {
          AngleDist: 0
          P0: [
-            1.05
+            1.00
          ]
          PDG: [
             22, 11, 13, 2212, 2112, 211, 111
          ]
          PDist: 0
          PadOutVectors: true
-         ParticleSelectionMode: "all"
+         ParticleSelectionMode: "singleRandom"
          PosDist: 0
          SigmaP: [
             9.5e-1
@@ -35,19 +35,19 @@ physics: {
             500
          ]
          SigmaThetaXZ: [
-            180
+            0
          ]
          SigmaThetaYZ: [
-            90
+            0
          ]
          SigmaX: [
-            360
+            0
          ]
          SigmaY: [
-            600
+            0
          ]
          SigmaZ: [
-            695
+            0
          ]
          T0: [
             500
@@ -60,13 +60,13 @@ physics: {
             0
          ]
          X0: [
-            100
+            200
          ]
          Y0: [
-            100
+            200
          ]
          Z0: [
-            695
+            300
          ]
          module_type: "SingleGen"
       }
